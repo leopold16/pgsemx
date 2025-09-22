@@ -1,0 +1,35 @@
+{
+  "name": "semantic-search-lib",
+  "version": "1.0.0",
+  "description": "A production-ready TypeScript library for semantic search using PostgreSQL, pgvector, and OpenAI embeddings",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "clean": "rimraf dist",
+    "build": "npm run clean && tsc",
+    "start": "ts-node src/examples/run.ts",
+    "lint": "echo \"(add your linter here)\""
+  },
+  "keywords": [
+    "semantic-search",
+    "postgresql",
+    "pgvector",
+    "openai",
+    "embeddings",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^5.0.0",
+    "pg": "^8.11.0",
+    "pgvector": "^0.2.0",
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.10.0",
+    "ts-node": "^10.9.0",
+    "rimraf": "^5.0.0"
+  }
+}
